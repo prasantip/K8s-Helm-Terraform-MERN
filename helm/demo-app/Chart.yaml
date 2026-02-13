@@ -1,0 +1,13 @@
+apiVersion: v2
+name: demo-app
+description: A Helm chart for MongoDB my-mern application
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
+keywords:
+  - mongodb
+  - my-mern
+  - kubernetes
+maintainers:
+  - name: DevOps Team
+    email: devops@example.com
